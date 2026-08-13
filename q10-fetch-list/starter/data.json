@@ -1,0 +1,5 @@
+[
+  { "name": "HWSet1", "available": 100 },
+  { "name": "HWSet2", "available": 20 },
+  { "name": "SensorKit", "available": 7 }
+]
